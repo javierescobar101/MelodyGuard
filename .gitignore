@@ -1,0 +1,8 @@
+# Ignore audio files
+*.wav
+
+# Ignore audit reports
+audit_report.png
+
+# Ignore Python cache files (standard practice)
+__pycache__/
